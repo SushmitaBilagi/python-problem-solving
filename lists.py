@@ -17,4 +17,6 @@ if __name__ == '__main__':
             arr.pop()
         elif command[0]=="reverse":
             arr.reverse()
-                    
+
+
+    
